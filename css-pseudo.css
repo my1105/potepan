@@ -1,0 +1,14 @@
+.link {
+  color: #364e96;
+  text-decoration: none;
+}
+
+.link::after {
+  content: " →";
+  display: inline-block;
+  transition: all 0.2s;
+}
+
+.link:hover::after {
+  margin-left: 6px;
+}
