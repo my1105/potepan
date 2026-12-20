@@ -1,0 +1,8 @@
+.btn {
+  background-color: #fba722;
+  color: #ffffff;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(247, 126, 20, 0.3);
+}
