@@ -1,0 +1,14 @@
+.btn {
+  display: inline-block;
+  background-color: #fba722;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(247, 126, 20, 0.25);
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #f77e14;
+}
