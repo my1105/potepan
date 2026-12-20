@@ -1,0 +1,29 @@
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  padding: 24px;
+  flex: 1;
+}
+
+.card-1 {
+  background-color: #fba722;
+}
+
+.card-2 {
+  background-color: #364e96;
+  color: #ffffff;
+}
+
+.card-3 {
+  background-color: #00a86b;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+}
