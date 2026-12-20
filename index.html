@@ -2,14 +2,26 @@
 <html>
   <head>
     <meta charset="utf-8">
-    <title>画像の表示</title>
+    <title>お問い合わせフォーム</title>
   </head>
   <body>
-    <img
-      src="https://res.cloudinary.com/he3zvdcui/image/upload/v1627893281/Curriculums/html_5/sea_qghbze_owfslc.jpg"
-      alt="綺麗な空と海"
-    >
-    <img src="https://placehold.jp/300x200.png" alt="300×200のダミー画像">
-    <img src="https://placehold.jp/150x150.png?text=3" alt="150×150のサムネイル">
+    <form action="sample_url">
+      <div>
+        <label for="name">名前</label>
+        <input type="text" id="name" name="name" placeholder="例：山田 太郎">
+      </div>
+
+      <div>
+        <label for="email">メールアドレス</label>
+        <input type="email" id="email" name="email" placeholder="example@potepan.com">
+      </div>
+
+      <div>
+        <label for="message">お問い合わせ内容</label>
+        <textarea id="message" name="message" placeholder="ご自由にお書きください"></textarea>
+      </div>
+
+      <input type="submit" value="送信する">
+    </form>
   </body>
 </html>
