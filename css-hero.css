@@ -1,0 +1,11 @@
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://placehold.jp/1280x720.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 400px;
+  color: #ffffff;
+  padding: 40px 20px;
+}
